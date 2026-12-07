@@ -7,7 +7,7 @@ name = "Standard Notes Server"
 description.en = "End-to-end encrypted note-taking app syncing server"
 description.fr = "Serveur de synchronisation de prise de notes chifrées de bout en bout"
 
-version = "2026.10.02~ynh2"
+version = "2026.12.02~ynh1"
 
 maintainers = ["Fabian Wilkens"]
 
@@ -46,8 +46,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/standardnotes/server/archive/b7d2f3664e005aba6e4df14eb73dc3f2e622f5a2.tar.gz"
-    sha256 = "ea8064602081370abc6f73f1567e7012b540bdafa59378ec117bd05d09395df0"
+    url = "https://github.com/standardnotes/server/archive/b6029d5fd8c7835cfb41edb1d17392b12c500cf0.tar.gz"
+    sha256 = "dfeb9f7ed03b5be8b6800f46cbd1d1f5bd3f4a608ea5654394926751662af467"
 
     autoupdate.strategy = "latest_github_commit"
 
